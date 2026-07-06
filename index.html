@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <!-- Makes the website look good on mobile screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Praveena Asapu | AI & CS Student</title>
+
+  <!-- Link to our CSS file (styles) -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Fonts: Sora for headings, DM Sans for body text -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;1,400&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ===================== NAVIGATION BAR ===================== -->
+  <!-- The top bar with your name and links to each section -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+
+      <!-- Your name/logo on the left -->
+      <a href="#home" class="nav-logo">Praveena<span>.</span></a>
+
+      <!-- Navigation links on the right -->
+      <!-- On mobile, these slide in/out using JavaScript -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about"    class="nav-link">About</a></li>
+        <li><a href="#skills"   class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#resume"   class="nav-link">Resume</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger icon — only shows on small screens -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </nav>
+
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <!-- The very first thing visitors see — your name, title, and intro -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+
+      <!-- Left side: text content -->
+      <div class="hero-text">
+        <p class="hero-greeting">Hi there, I'm</p>
+        <h1 class="hero-name">Praveena<br>Asapu</h1>
+        <h2 class="hero-role">AI &amp; Autonomous Systems Student</h2>
+        <p class="hero-intro">
+          I am passionate about AI/ML, software development, and problem-solving.
+          I enjoy building real-world projects using Python, React.js, and Computer Vision.
+        </p>
+
+        <!-- Call-to-action buttons -->
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact"  class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+
+      <!-- Right side: decorative avatar / initials badge -->
+      <div class="hero-visual">
+        <div class="hero-avatar">
+          <span class="avatar-initials">PA</span>
+          <!-- Floating skill tags around the avatar -->
+          <span class="float-tag tag-1">Python</span>
+          <span class="float-tag tag-2">React.js</span>
+          <span class="float-tag tag-3">CV</span>
+          <span class="float-tag tag-4">ML</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Animated background grid lines (purely decorative) -->
+    <div class="hero-bg-grid" aria-hidden="true"></div>
+  </section>
+
+
+  <!-- ===================== ABOUT SECTION ===================== -->
+  <!-- A short paragraph about who you are -->
+  <section class="about section" id="about">
+    <div class="container">
+
+      <h2 class="section-title">About <span>Me</span></h2>
+      <div class="section-line"></div>
+
+      <div class="about-grid">
+
+        <!-- Left card: personal info -->
+        <div class="about-card about-info">
+          <h3>Who I am</h3>
+          <p>
+            I'm a B.Tech Computer Science &amp; Engineering student at
+            <strong>KLEF Deemed University</strong>, currently maintaining a
+            CGPA of <strong>8.96</strong>.
+          </p>
+          <p>
+            I love turning ideas into working software. Whether it's detecting
+            diseases with machine learning, analyzing traffic with computer
+            vision, or building smooth web apps — I'm always looking for
+            hands-on challenges that help me grow.
+          </p>
+          <p>
+            Outside of code, I enjoy exploring new tools, collaborating with
+            peers, and staying curious about the latest developments in AI.
+          </p>
+        </div>
+
+        <!-- Right card: quick stats / highlights -->
+        <div class="about-card about-highlights">
+          <div class="highlight-item">
+            <span class="highlight-icon">🎓</span>
+            <div>
+              <strong>KLEF Deemed University</strong>
+              <p>B.Tech — Computer Science &amp; Engineering</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-icon">📊</span>
+            <div>
+              <strong>CGPA: 8.96</strong>
+              <p>Consistently strong academic record</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-icon">🤖</span>
+            <div>
+              <strong>AI &amp; Machine Learning</strong>
+              <p>Core interest &amp; area of specialization</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-icon">🌐</span>
+            <div>
+              <strong>Web Development</strong>
+              <p>React.js, HTML, CSS, JavaScript</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-icon">👁️</span>
+            <div>
+              <strong>Computer Vision</strong>
+              <p>OpenCV, YOLO, image processing</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== SKILLS SECTION ===================== -->
+  <!-- Your technical skills grouped by category -->
+  <section class="skills section" id="skills">
+    <div class="container">
+
+      <h2 class="section-title">My <span>Skills</span></h2>
+      <div class="section-line"></div>
+
+      <div class="skills-grid">
+
+        <!-- Programming Languages -->
+        <div class="skill-category">
+          <h3 class="category-title">
+            <span class="cat-icon">💻</span> Programming
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">MySQL</span>
+          </div>
+        </div>
+
+        <!-- Web Technologies -->
+        <div class="skill-category">
+          <h3 class="category-title">
+            <span class="cat-icon">🌐</span> Web
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">React.js</span>
+          </div>
+        </div>
+
+        <!-- Developer Tools -->
+        <div class="skill-category">
+          <h3 class="category-title">
+            <span class="cat-icon">🛠️</span> Tools
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Eclipse</span>
+            <span class="skill-tag">GitHub</span>
+          </div>
+        </div>
+
+        <!-- Cloud & DevOps -->
+        <div class="skill-category">
+          <h3 class="category-title">
+            <span class="cat-icon">☁️</span> Cloud &amp; DevOps
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-tag">AWS</span>
+            <span class="skill-tag">Jenkins</span>
+            <span class="skill-tag">Kubernetes</span>
+            <span class="skill-tag">Terraform</span>
+            <span class="skill-tag">CI/CD</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== PROJECTS SECTION ===================== -->
+  <!-- Cards for each of your projects -->
+  <section class="projects section" id="projects">
+    <div class="container">
+
+      <h2 class="section-title">My <span>Projects</span></h2>
+      <div class="section-line"></div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: Disease Prediction -->
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-icon">🏥</span>
+            <h3 class="project-title">AI-Powered Multi Disease Prediction System</h3>
+          </div>
+          <p class="project-desc">
+            Built a machine learning system that predicts multiple diseases
+            (like diabetes and heart disease) based on patient data.
+            The system uses trained classification models with an easy-to-use web interface.
+          </p>
+          <div class="project-tags">
+            <span class="proj-tag">Python</span>
+            <span class="proj-tag">Scikit-learn</span>
+            <span class="proj-tag">Flask</span>
+            <span class="proj-tag">ML</span>
+          </div>
+          <a
+            href="https://github.com/AsapuPraveena"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-sm btn-github"
+          >
+            ⭐ View on GitHub
+          </a>
+        </div>
+
+        <!-- Project 2: YOLO Traffic Analyzer -->
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-icon">🚦</span>
+            <h3 class="project-title">Traffic Analyzer using YOLO &amp; OpenCV</h3>
+          </div>
+          <p class="project-desc">
+            A real-time traffic analysis tool that uses the YOLO object detection
+            model to count and classify vehicles from video feeds.
+            Helps in understanding traffic density and flow patterns.
+          </p>
+          <div class="project-tags">
+            <span class="proj-tag">Python</span>
+            <span class="proj-tag">YOLO</span>
+            <span class="proj-tag">OpenCV</span>
+            <span class="proj-tag">Computer Vision</span>
+          </div>
+          <a
+            href="https://github.com/AsapuPraveena"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-sm btn-github"
+          >
+            ⭐ View on GitHub
+          </a>
+        </div>
+
+        <!-- Project 3: E-Commerce Website -->
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-icon">🛒</span>
+            <h3 class="project-title">E-Commerce Website using React.js</h3>
+          </div>
+          <p class="project-desc">
+            A fully functional e-commerce front-end built with React.js.
+            Features include product listing, category filtering, a shopping cart,
+            and a clean, responsive UI for a smooth user experience.
+          </p>
+          <div class="project-tags">
+            <span class="proj-tag">React.js</span>
+            <span class="proj-tag">JavaScript</span>
+            <span class="proj-tag">CSS</span>
+            <span class="proj-tag">HTML</span>
+          </div>
+          <a
+            href="https://github.com/AsapuPraveena"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-sm btn-github"
+          >
+            ⭐ View on GitHub
+          </a>
+        </div>
+
+        <!-- Project 4: Java Game -->
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-icon">🎮</span>
+            <h3 class="project-title">Java-Based Simple Game</h3>
+          </div>
+          <p class="project-desc">
+            A beginner-friendly Java game that demonstrates core OOP concepts
+            like inheritance, polymorphism, and encapsulation.
+            Includes game logic, score tracking, and a simple graphical interface.
+          </p>
+          <div class="project-tags">
+            <span class="proj-tag">Java</span>
+            <span class="proj-tag">OOP</span>
+            <span class="proj-tag">Swing / AWT</span>
+          </div>
+          <a
+            href="https://github.com/AsapuPraveena"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-sm btn-github"
+          >
+            ⭐ View on GitHub
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== RESUME SECTION ===================== -->
+  <!-- Let visitors download your resume -->
+  <section class="resume section" id="resume">
+    <div class="container">
+
+      <h2 class="section-title">My <span>Resume</span></h2>
+      <div class="section-line"></div>
+
+      <div class="resume-box">
+        <div class="resume-text">
+          <h3>Want to know more about me?</h3>
+          <p>
+            Download my resume to see my full academic background, skills,
+            certifications, and project details — all in one place.
+          </p>
+        </div>
+        <!-- Replace "resume.pdf" with the actual file name once you have it -->
+        <a href="resume.pdf" download class="btn btn-primary btn-large">
+          ⬇ Download Resume
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ===================== CONTACT SECTION ===================== -->
+  <!-- How people can reach you -->
+  <section class="contact section" id="contact">
+    <div class="container">
+
+      <h2 class="section-title">Get in <span>Touch</span></h2>
+      <div class="section-line"></div>
+      <p class="contact-subtext">
+        I'm open to internships, collaborations, and learning opportunities.
+        Feel free to reach out!
+      </p>
+
+      <div class="contact-grid">
+
+        <!-- Email -->
+        <a href="mailto:cseelge@gmail.com" class="contact-card">
+          <span class="contact-icon">✉️</span>
+          <div>
+            <strong>Email</strong>
+            <p>cseelge@gmail.com</p>
+          </div>
+        </a>
+
+        <!-- GitHub -->
+        <a
+          href="https://github.com/AsapuPraveena"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-card"
+        >
+          <span class="contact-icon">🐙</span>
+          <div>
+            <strong>GitHub</strong>
+            <p>AsapuPraveena</p>
+          </div>
+        </a>
+
+        <!-- LinkedIn — update the href once you have your LinkedIn URL -->
+        <a
+          href="https://linkedin.com/in/praveena-asapu"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-card"
+        >
+          <span class="contact-icon">💼</span>
+          <div>
+            <strong>LinkedIn</strong>
+            <p>Praveena Asapu</p>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <p>© 2026 Praveena Asapu — Designed &amp; Built with ❤️</p>
+  </footer>
+
+
+  <!-- Link to our JavaScript file (interactions &amp; animations) -->
+  <script src="script.js"></script>
+
+</body>
+</html>
